@@ -1,0 +1,35 @@
+:root{
+    /*declaração de variaveis*/
+    --cor-letra-h1: #110303;
+    --cor-letra-h2: #110303;
+    --fonte-padrao: 'Arial', sans-serif;
+    --cor-fundo: #e0e4fc;
+    --img-width:350px;
+    --img-height:auto;
+    --cor-fundo-div:#b7c1fd;
+
+}
+body{
+    font-family: var(--fonte-padrao);
+    background-color: var(--cor-fundo);
+}
+h1{
+    color: var(--cor-letra-h1);
+}
+h1 {
+    color: var(--cor-letra-h1);
+}
+
+img {
+    /*100% viewport width*/
+    width: var(--img-width);
+    /*100% viewport height*/
+    height: var(--img-height);
+}
+div {
+     /*100% viewport width*/
+    width:100vw;
+    /*100% viewport height*/
+    height:100vw;
+    background-color:var(--cor-fundo-div) ;
+}
